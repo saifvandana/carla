@@ -10,8 +10,11 @@ It can also make use of the global route planner to follow a specifed route
 """
 
 import carla
+import sys
 from enum import Enum
 from shapely.geometry import Polygon
+
+sys.path.insert(0,r'C:\DReyeVR\carla\PythonAPI\carla')
 
 from agents.navigation.local_planner import LocalPlanner
 from agents.navigation.global_route_planner import GlobalRoutePlanner

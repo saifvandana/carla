@@ -94,7 +94,17 @@
 		},
 		{
 			"Name": "SteamVR",
-			"Enabled": false
+			"Enabled": true,
+			"WhitelistPlatforms": [
+				"Win32",
+				"Win64",
+				"Linux"
+			],
+			"SupportedTargetPlatforms": [
+				"Win32",
+				"Win64",
+				"Linux"
+			]
 		},
 		{
 			"Name": "RenderDocPlugin",
@@ -108,6 +118,15 @@
 		{
 			"Name": "EditorScriptingUtilities",
 			"Enabled": true
+		},
+		{
+			"Name": "LogitechWheelPlugin",
+			"Enabled": true
+		},
+		{
+			"Name": "MultiWindows4UE4",
+			"Enabled": true,
+			"MarketplaceURL": "com.epicgames.launcher://ue/marketplace/content/8cff7837a1214799ba4c628949c51dcb"
 		}
 	]
 }
